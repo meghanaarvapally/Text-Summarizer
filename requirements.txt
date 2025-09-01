@@ -5,3 +5,4 @@ sentencepiece
 pdfplumber
 python-docx
 sumy
+nltk
